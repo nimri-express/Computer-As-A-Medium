@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: f62c54f11f389f2458ff7c03f3db9a18
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - playerPrefab: {instanceID: 0}
+  - enemyOnePrefab: {instanceID: 0}
+  - cloudPrefab: {instanceID: 0}
+  - coinPrefab: {instanceID: 0}
+  - powerupPrefab: {instanceID: 0}
+  - audioPlayer: {instanceID: 0}
+  - powerupSound: {instanceID: 0}
+  - powerdownSound: {instanceID: 0}
+  - powerupText: {instanceID: 0}
+  - livesText: {instanceID: 0}
+  - scoreText: {instanceID: 0}
+  - menuMusic: {fileID: 8300000, guid: ae2f26e216f9f6f46b604650104e9b24, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
